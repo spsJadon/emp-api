@@ -1,0 +1,22 @@
+[project]
+name = "emp-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shiv Pratap Singh", email = "shiv-pratap-singh.jadon@capgemini.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.166.0",
+    "psycopg[binary]>=3.3.10",
+    "sqlalchemy>=2.1.10",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+emp-api = "emp_api:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
